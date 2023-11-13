@@ -273,6 +273,7 @@ Defines the formatting that announcement messages are sent as, when enabled. All
 ```
 
 Example Discord Webhook
+
 ![](https://i.gyazo.com/4370a3d9693ec46c20383b141a9e7faa.png)
 ### Webhook URL
 A Discord Webhook URL. See [Intro to Webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) by Discord for a guide to creating a URL.
