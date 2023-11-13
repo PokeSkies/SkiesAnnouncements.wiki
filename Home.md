@@ -13,9 +13,9 @@ Commands and Permissions can be found [here](https://github.com/PokeSkies/SkiesA
 Information on the Main Configuration file can be found [here](https://github.com/PokeSkies/SkiesAnnouncements/wiki/Main-Configuration).
 
 #### Announcement Groups
-Learn how to configure Announcement Groups in the [Announcement Configuration](https://github.com/PokeSkies/SkiesAnnouncements/wiki/GUI-Configuration) guide.
+Learn how to configure Announcement Groups in the [Announcement Configuration](https://github.com/PokeSkies/SkiesAnnouncements/wiki/Announcement-Configuration) guide.
 
 ***
 
 ### Examples
-Example Announcement Groups can be found found [here](https://github.com/PokeSkies/SkiesAnnouncements/wiki/GUI-Examples).
+Example Announcement Groups can be found found [here](https://github.com/PokeSkies/SkiesAnnouncements/wiki/Announcement-Examples).
