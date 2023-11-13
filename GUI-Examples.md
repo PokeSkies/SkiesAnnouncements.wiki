@@ -3,7 +3,7 @@ Example Announcement Group configurations for SkiesAnnouncement! More will be ad
 # Default
 Default example Announcement Group provided with the Mod.
 <details>
-<summary><b>example_gui.json</b></summary>
+<summary><b>example_group.json</b></summary>
 
 ```json
 {
