@@ -1,7 +1,7 @@
-This guide explains creating and editing GUIs
+This guide explains creating and editing Announcement Groups
 
 # Announcement Group Options
-These options the properties of this anouncement group
+These options define the properties for this anouncement group
 ```json
 {
   "enabled": true,
